@@ -1,0 +1,12 @@
+body{
+    background-color:rgb(red, green, blue);
+}
+h1{
+    background-color: black;
+    color: white;
+    text-align: left;
+    text-decoration: dotted;
+    text-transform: lowercase;
+
+
+}

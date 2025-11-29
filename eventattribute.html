@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <style>
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            border-radius: 50%;
+            }
+    </style> -->
+</head>
+<body onkeyup="a()">
+    <h1 id="h11">Hello World</h1>
+    <!-- <div onmouseover="Ballon()"></div>
+    <P onclick="Balloon()">Double Click</P>
+    <h1 onmouseout="Balloon()">Click</h1>
+    <script>
+        function Balloon() { 
+            document.write("<h1>Balloon Popped</h1>");
+        }   
+    </script> -->
+    <input type="text">
+    <input type="text" id="textbox" onkeyup="convertUpper()" placeholder="Type lowercase">
+    <script>
+    function convertUpper() {
+        let input = document.getElementById("textbox");
+        input.value = input.value.toUpperCase();    
+      }
+    function a() {
+       alert("Hello Dhruv");
+    }
+    document.getElementById("h11").addEventListener("click", function(){this.style.color="red"})
+      </script>
+    
+</body>
+</html>

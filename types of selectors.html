@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of Selectors in CSS</title>
+    <style>
+     h1{
+        color: antiquewhite; background-color: rgb(12, 12, 55);text-align: right;
+    }/* comment in css */
+    #idselector{ 
+        color: white;
+        background-color: rgb(71, 14, 14);
+        text-align: left ;}
+
+    #idselector1{
+        color: black; 
+        background-color: rgb(179, 120, 120);
+        text-align: center;}
+
+    .c{color: rgb(148, 33, 33); 
+        text-align: left;
+        font-size: 40px;}
+
+    a:hover{
+        color: chocolate;
+        font-size: 30px;
+        font-display: fallback;
+    }
+    </style>
+   
+</head>
+<body>
+    <h1>Hello World: Types Selector</h1>
+    <h1 id="idselector">Hello World: ID Selector</h1>
+    <h1 id="idselector1">Hello World :id selector 1</h1>
+    <h2>class selector1</h2>
+    <h3 class="c">class selector2</h3>
+    <p> class selector3</p>
+    <div>
+        <a href="https://www.google.com" class="c">GOOGLE</a>
+        <a href="https://www.instagram.com/">INSTA</a>
+    </div>
+</body>
+</html>
